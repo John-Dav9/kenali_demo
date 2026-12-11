@@ -1,0 +1,1 @@
+{"name": "KENALI Services", "short_name": "KENALI", "icons": [{"src": "assets/img/fav-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "assets/img/fav-512.png", "sizes": "512x512", "type": "image/png"}], "theme_color": "#0B2454", "background_color": "#ffffff", "display": "standalone"}

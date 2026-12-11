@@ -1,0 +1,8 @@
+# Démo privée : aucune indexation.
+User-agent: *
+Disallow: /
+
+# Site définitif : remplacer par
+# User-agent: *
+# Allow: /
+# Sitemap: https://www.kenali-services.com/sitemap.xml
